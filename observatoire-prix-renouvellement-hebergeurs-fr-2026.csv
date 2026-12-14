@@ -1,0 +1,11 @@
+hebergeur_formule,juridiction_data,prix_appel_ht_eur_mois,duree_promo_mois,renouvellement_ht_eur_mois,hausse_pct,cout_1an_ht_eur,cout_3ans_ht_eur,cout_5ans_ht_eur,cout_5ans_ttc_eur,notes
+"LWS Perso","France (UE)",1.49,12,3.99,"+168%",18,114,209,251,"Hors nom de domaine des l an 2"
+"Hostinger Premium","UE (Lituanie/NL)",2.99,48,7.99,"+167% (an 5)",144,144,239,287,"Exige paiement comptant 48 mois pour 2.99 EUR/mois"
+"OVHcloud Perso","France (UE)",2.99,12,5.99,"+100%",36,180,323,388,"Hors nom de domaine des l an 2"
+"Infomaniak Hebergement Web","Suisse (RGPD)",5.75,0,5.75,"0%",69,207,345,414,"Tarif constant sans engagement pluriannuel"
+"Ex2 Perso (Green)","France / Canada",2.95,12,7.93,"+169%",35,226,416,499,"Tarifs indicatifs HT convertis en EUR"
+"o2switch Grow","France (UE)",7.00,12,7.00,"0%",84,252,420,504,"Tarif stable"
+"OVHcloud Pro","France (UE)",2.99,12,9.99,"+234%",36,276,515,618,"Hors nom de domaine des l an 2"
+"IONOS Plus","Allemagne (UE)",1.00,12,11.00,"+1000%",12,276,540,648,"Hausse majeure au 13e mois"
+"o2switch Cloud","France (UE)",2.00,12,16.00,"+700%",24,408,792,950,"Hausse majeure au 13e mois"
+"PlanetHoster The World","France / Suisse",6.00,24,16.00-24.00,"+167-300%",144,336+,720-1008,864-1210,"Varie selon configuration ressources (Standard vs Projets multiples)"
