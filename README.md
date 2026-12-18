@@ -1,5 +1,7 @@
 # Observatoire des prix de renouvellement hébergeurs France (Décembre 2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25367719.svg)](https://doi.org/10.5281/zenodo.25367719)
+
 Jeu de données ouvert (CSV) comparant les tarifs d’appel promotionnels et les tarifs réels de renouvellement sur 1, 3 et 5 ans (HT et TTC, TVA 20 %) de **8 hébergeurs web majeurs en France / UE / Suisse** (10 formules mutualisées et cloud).
 
 - **Étude complète & méthodologie :** [BoostVisibilité — Observatoire des prix de renouvellement hébergeurs France](https://boostvisibilite.com/guides/observatoire-prix-renouvellement-hebergeurs)
@@ -32,4 +34,4 @@ Jeu de données ouvert (CSV) comparant les tarifs d’appel promotionnels et les
 
 ## Citation
 
-> BoostVisibilité (2026). *Observatoire des prix de renouvellement hébergeurs France (déc. 2026)*. https://boostvisibilite.com/guides/observatoire-prix-renouvellement-hebergeurs
+> BoostVisibilité (2026). *Observatoire des prix de renouvellement hébergeurs France (déc. 2026)* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25367719 — Full study: https://boostvisibilite.com/guides/observatoire-prix-renouvellement-hebergeurs
